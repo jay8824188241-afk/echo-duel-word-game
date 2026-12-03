@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echo Duel — a word-chain duel where letters pay double</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div class="brand">ECHO<span>DUEL</span></div>
+    <div id="hud-score"></div>
+    <div class="hud-side">
+      <div id="hud-hearts"></div>
+      <div id="hud-round"></div>
+      <div class="hud-btns">
+        <button id="help-btn" type="button">HOW TO PLAY</button>
+        <button id="sound-btn" type="button">SOUND ON</button>
+        <button id="pause-btn" type="button">PAUSE</button>
+      </div>
+    </div>
+    <div id="timer"><div id="timer-fill"></div><span id="timer-text"></span></div>
+  </header>
+
+  <main id="stage"></main>
+  <section id="title-panel" class="panel-screen"></section>
+  <section id="end-panel" class="panel-screen" hidden></section>
+
+  <div id="controls">
+    <input id="word-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
+      placeholder="type your word" aria-label="Your word">
+    <button id="play-btn" type="button">PLAY WORD ↵</button>
+    <button id="wild-btn" type="button">WILD LETTER</button>
+    <button id="pass-btn" type="button">PASS −♥</button>
+  </div>
+
+  <section id="help-panel" class="overlay" hidden></section>
+  <section id="pause-panel" class="overlay" hidden></section>
+  <p id="status" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
